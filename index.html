@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>100 Pastas — ricas, fáciles y baratas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#/">🍝 <span>100 <b>Pastas</b></span></a>
+  <span class="sp"></span>
+  <button class="btn ghost" id="btnSorpresa">🎲 Sorpréndeme</button>
+  <button class="btn" id="btnCompra">🛒 Mi compra<span class="badge" id="nCompra">0</span></button>
+</header>
+
+<main id="app"></main>
+
+<footer>Recetas para 2 porciones · precios en 3 niveles ($ baratísima · $$ barata · $$$ un gustito) · hecho con ❤️ y mucho queso rallado</footer>
+
+<div class="panel" id="panel">
+  <div class="velo" id="velo"></div>
+  <aside class="cajon">
+    <button class="cerrar" id="cerrar" aria-label="Cerrar">✕</button>
+    <h2>🛒 Mi lista de compras</h2>
+    <p class="nota" id="notaCompra"></p>
+    <div id="cuerpoCompra"></div>
+  </aside>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="data/r1.js"></script>
+<script src="data/r2.js"></script>
+<script src="data/r3.js"></script>
+<script src="data/r4.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
